@@ -1,0 +1,10 @@
+{
+  "version": "0.5.7",
+  "pub_date": "2026-12-13T12:47:17.777Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROVNNcHpNdy8yVGJuWi91Um90amNhbm5PeEo3eVlmSml4bGt0SC9ySytvMVV0a0c0MC9RZk5oQjVXbmswd2dTQVBLdnBNd3Ntd2xNUlVWL2UyMDZNREt6OWV2bVFmY0E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTY2MDM3CWZpbGU6Z2FpLXN0b2NrLWRlc2t0b3AtdjJfMC41LjdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS43Ck50blNxcjFUcGl1VVRHTUlxWFdIRVNHanZGcmM1SVNyNy9SdEFva2lPRG1mVGdXUzR5VENNbjFDcERtVnB1WFEwN0JZaFArSVJhZ1UwTSs1U3V2YUNRPT0K",
+      "url": "https://github.com/Raimon77/gai-stock-releases/releases/download/v0.5.7/gai-stock-desktop-v2_0.5.7_x64-setup.exe"
+    }
+  }
+}
