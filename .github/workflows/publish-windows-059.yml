@@ -1,0 +1,29 @@
+name: Stage signed Windows 0.5.9 release
+
+on:
+  push:
+    branches: ['ci/publish-windows-0.5.9']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+
+      - name: Upload the verified release files to a draft
+        shell: bash
+        working-directory: release-assets
+        run: |
+          set -euo pipefail
+          sha256sum --check SHA256SUMS.txt
+          gh api "repos/$GH_REPO/releases/482907509" | jq -e '.draft and .tag_name == "v0.5.9" and (.assets | length == 0)' >/dev/null
+          gh release upload v0.5.9 gai-stock-desktop-v2_0.5.9_x64-setup.exe gai-stock-desktop-v2_0.5.9_x64-setup.exe.sig latest.json
