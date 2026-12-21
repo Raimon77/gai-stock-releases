@@ -1,0 +1,3 @@
+1558fa2cb0959b4a72c0a50a9a3ae24104f66c90bb9db2c1362ca9d99a6db043  gai-stock-desktop-v2_0.6.2_x64-setup.exe
+31fe65c69f7c462490d709719fa8670ba1d4a384b13ad70920bbe8b73ecdb7d9  gai-stock-desktop-v2_0.6.2_x64-setup.exe.sig
+15a87140e0ce1bc3cd49754839a22206d4f6d76aac825fe9491cc5342553efb9  latest.json
